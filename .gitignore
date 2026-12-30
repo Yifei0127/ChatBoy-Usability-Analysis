@@ -1,0 +1,10 @@
+*.xlsx
+*.xls
+*.pdf
+*.mp4
+*.docx
+*.pptx
+.Rhistory
+.RData
+private/
+raw/

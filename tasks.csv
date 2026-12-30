@@ -1,0 +1,7 @@
+step,task,attempts,independent,median_seconds
+1,Understand the introduction,6,4,97.5
+2,Start the pre-test,6,6,28
+3,Answer the first question,6,6,177.5
+4,Highlight and explain,6,6,232.5
+5,Change a highlight,6,6,43.5
+6,Review and submit,6,5,87.5

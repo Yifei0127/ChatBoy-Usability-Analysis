@@ -2,6 +2,8 @@
 
 All six readers finished the final prototype. Only **three finished without a hint**. I would test a shorter introduction before changing the highlighting tool.
 
+![Independent readers by step. Introduction 4 of 6, review 5 of 6, all other steps 6 of 6.](completion.svg)
+
 | V15 measure | Result |
 | --- | ---: |
 | Tasks completed independently | 33/36 (91.7%) |
